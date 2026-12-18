@@ -1,0 +1,14 @@
+{
+  "name": "game-assistant-skills",
+  "description": "Game Assistant: gaming buddy skills for personal AI agents. Text only, no API keys.",
+  "owner": {
+    "name": "slive777"
+  },
+  "plugins": [
+    {
+      "name": "game-assistant",
+      "source": "./",
+      "description": "Gaming buddy skills that read your real play history with no API keys: what to play next, spoiler-free hints, progress tracking and live deals. Text only."
+    }
+  ]
+}

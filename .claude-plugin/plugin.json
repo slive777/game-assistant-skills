@@ -1,0 +1,19 @@
+{
+  "name": "game-assistant",
+  "description": "Gaming buddy skills that read your real play history with no API keys: what to play next, spoiler-free hints, progress tracking and live deals. Text only.",
+  "version": "1.0.0",
+  "author": {
+    "name": "slive777"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/slive777/game-assistant-skills",
+  "keywords": [
+    "gaming",
+    "steam",
+    "xbox",
+    "playstation",
+    "nintendo",
+    "game-pass",
+    "agent-skills"
+  ]
+}
